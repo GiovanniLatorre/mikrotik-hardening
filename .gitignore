@@ -1,0 +1,46 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials/
+
+# Local AWS / org config (copy from *.example)
+config/accounts.yaml
+accounts/org_accounts.json
+
+# Generated evidence and inventories
+evidence-pack/
+Outputs/
+data/
+*.db
+orgs_output.json
+*_report*.json
+audit_report*.json
+zero_export.json
+inventory_*.json
+scan_raw.ndjson
+roles_esta_conta.csv
+
+# Benchmarks / logs
+benchmark_results/
+*.log
+*.tmp
+
+# OS
+.DS_Store
